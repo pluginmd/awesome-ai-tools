@@ -54,6 +54,7 @@ Awesome AI Tools of the Future
 - [Perplexity](https://www.perplexity.ai)
 - [YOU](https://you.com)
 - [Consensus](https://consensus.app/search/)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language evidence-based health directory with 60 browser-private clinical tools, 52 specialty quizzes, 5 SKILL.md agent skills, and zero-auth Remote MCP (12 read-only tools).
 
 ### Community
 - [Hugging Face](https://huggingface.co)
